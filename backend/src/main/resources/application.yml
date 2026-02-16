@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: steam-time-manage
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/steamtime
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+steam:
+  api-key: ${STEAM_API_KEY}
+  base-url: https://api.steampowered.com
+
+server:
+  port: 8080
